@@ -1,0 +1,3 @@
+[submodule "Desktop/Arkroom/build/modules/JUCE"]
+	path = Desktop/Arkroom/build/modules/JUCE
+	url = https://github.com/juce-framework/JUCE.git
